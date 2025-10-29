@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "113998628301",
+    "project_id": "lab10leticia",
+    "storage_bucket": "lab10leticia.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:113998628301:android:ecae8fe03cb898267bb084",
+        "android_client_info": {
+          "package_name": "com.example.makeitso"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-d4b7f8NuFjRkRHufnfJ15kqb4LoXnng"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
